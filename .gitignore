@@ -1,0 +1,11 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+# Original datasets and generated per-image records are intentionally not tracked.
+data/
+reports/**/ *_predictions.csv
+reports/**/*_predictions.csv
+reports/**/demo*_log.csv

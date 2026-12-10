@@ -1,0 +1,8 @@
+Dataset: HaGRID, A. Kapitanov, K. Kvanchiani, A. Nagaev, R. Kraynov and A. Makhliarchuk, WACV 2024.
+Sample publisher: Christian J. Mills, hagrid-sample-30k-384p, revision 40b00da827c57b98efb5bc73f5abf49307c713d4.
+The original coursework package used 2,380 unmodified photos from that sample. The photos and their manifest are not included in this curated repository. Consult the original HaGRID sample publisher for current dataset licensing and attribution terms before obtaining or using the images.
+MediaPipe Hand Landmarker model source: https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task
+Model SHA256: fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1
+MediaPipe Python package LICENSE and NOTICE are included alongside this file. Other Python dependency notices accompany the respective installed packages.
+The project-trained SVM files, source code and experiment records are provided for MA6216 coursework review. No additional public licence is assigned to group-authored material by this packaging step.
+
